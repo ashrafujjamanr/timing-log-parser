@@ -1,0 +1,17 @@
+Startpoint: reg_A
+Endpoint: reg_B
+Slack: -0.35 ns
+Path Delay: 3.21 ns
+Clock: clk_main
+
+Startpoint: reg_C
+Endpoint: reg_D
+Slack: 0.12 ns
+Path Delay: 2.85 ns
+Clock: clk_aux
+
+Startpoint: reg_X
+Endpoint: reg_Y
+Slack: -0.10 ns
+Path Delay: 3.05 ns
+Clock: clk_main
